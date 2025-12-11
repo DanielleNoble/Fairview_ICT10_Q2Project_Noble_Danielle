@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT Seatwork - Clubs</title>
+
+    <style>
+      :root{
+        --bg-1: #f9d7d5;
+        --bg-2: #dd7a73;
+        --accent: #ce9462;
+        --card-bg: #ffffff;
+        --muted: #6b6b6b;
+      }
+
+      html,body{
+        height:100%;
+        margin:0;
+        font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing:antialiased;
+        -moz-osx-font-smoothing:grayscale;
+        background: linear-gradient(160deg,var(--bg-1),var(--bg-2));
+        color:#222;
+      }
+
+      .page-wrap{
+        min-height:100%;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        padding:40px 16px;
+      }
+
+      .welcome-card{
+        width:100%;
+        max-width:640px;
+        background:var(--card-bg);
+        border-radius:14px;
+        padding:28px;
+        box-shadow:0 12px 30px rgba(0,0,0,0.12);
+        border-top:4px solid rgba(206,148,98,0.12);
+        text-align:left;
+      }
+
+      .Club-box {
+        background:#fff;
+        border-radius:10px;
+        padding:16px;
+        border:1px solid var(--accent);
+        box-shadow:0 6px 18px rgba(0,0,0,0.12);
+        margin-top:16px;
+      }
+</style>
+<body>
+    <body>
+    <div class="container">
+        <a href="Home.html" class="btn btn-link mb-3">← Home</a>
+        <h1>Clubs Information</h1>
+    </div>
+</body>
+
+        <div class="mb-3">
+           <label for="club" class="form-label">Choose a club</label>
+           <select id="club" class="form-select">
+                <option value="" selected disabled>Select a club</option>
+                <option value="Science Club">Science Club</option>
+                <option value="Dance Club">Dance Club</option>
+                <option value="ComArts Club">ComArts Club</option>
+                <option value="Marching Band Club">Marching Band Club</option>
+                <option value="Volleyball Varsity">Volleyball Varsity</option>
+                <option value="Basketball Varsity">Basketball Varsity</option>
+            </select>
+            <button class="btn btn-primary" py-click="display_club_info">Submit</button>
+            <div id="club_info_display"></div>
+
+<script type="py" src="Dict.Py"></script>
+</body>
